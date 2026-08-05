@@ -1,0 +1,6 @@
+{
+  "name": "ClipForge AI",
+  "description": "Convert long videos into short vertical captioned clips for TikTok, Shorts, and Reels with AI highlight detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
