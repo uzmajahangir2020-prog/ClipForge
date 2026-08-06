@@ -7,7 +7,7 @@ export const DEMO_PRESETS: DemoPreset[] = [
     category: 'AI & Tech Podcast',
     duration: '14:20',
     thumbnailUrl: 'https://images.unsplash.com/photo-1589254065878-42c9da997008?auto=format&fit=crop&w=800&q=80',
-    videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4',
+    videoUrl: 'https://raw.githubusercontent.com/chthomos/video-media-samples/master/big-buck-bunny-480p-30sec.mp4',
     youtubeUrl: 'https://www.youtube.com/watch?v=jvqFAi7vkBc',
     description: 'Deep dive into next-gen synthetic intelligence, multimodal reasoning, and silicon chips.'
   },
@@ -17,7 +17,7 @@ export const DEMO_PRESETS: DemoPreset[] = [
     category: 'Gaming & Streams',
     duration: '08:45',
     thumbnailUrl: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80',
-    videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4',
+    videoUrl: 'https://raw.githubusercontent.com/chthomos/video-media-samples/master/big-buck-bunny-1080p-60fps-30sec.mp4',
     youtubeUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
     description: 'Insane clutch sequence with high energy commentary and crowd reactions.'
   },
@@ -27,7 +27,7 @@ export const DEMO_PRESETS: DemoPreset[] = [
     category: 'Keynote & Growth',
     duration: '18:10',
     thumbnailUrl: 'https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80',
-    videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4',
+    videoUrl: 'https://raw.githubusercontent.com/chthomos/video-media-samples/master/big-buck-bunny-1080p-30sec.mp4',
     youtubeUrl: 'https://www.youtube.com/watch?v=3JZ_D3ELwOQ',
     description: 'Keynote speech on deep work routines, dopamine detoxes, and building relentless focus.'
   },
@@ -37,7 +37,7 @@ export const DEMO_PRESETS: DemoPreset[] = [
     category: 'Startup Pitch',
     duration: '11:05',
     thumbnailUrl: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80',
-    videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4',
+    videoUrl: 'https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/big_buck_bunny.mp4',
     youtubeUrl: 'https://www.youtube.com/watch?v=2L74ksczZls',
     description: 'Founder breakdown of unit economics, viral distribution hooks, and enterprise sales.'
   }
@@ -67,7 +67,7 @@ export const INITIAL_SAMPLE_PROJECTS: Project[] = [
         captionEnabled: true,
         captionStyle: 'bold_yellow',
         reframingX: 50,
-        videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4',
+        videoUrl: 'https://raw.githubusercontent.com/chthomos/video-media-samples/master/big-buck-bunny-480p-30sec.mp4',
         thumbnailUrl: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80',
         aspectRatio: '9:16',
         transcriptWords: [
@@ -110,7 +110,7 @@ export const INITIAL_SAMPLE_PROJECTS: Project[] = [
         captionEnabled: true,
         captionStyle: 'tiktok',
         reframingX: 45,
-        videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4',
+        videoUrl: 'https://raw.githubusercontent.com/chthomos/video-media-samples/master/big-buck-bunny-1080p-60fps-30sec.mp4',
         thumbnailUrl: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80',
         aspectRatio: '9:16',
         transcriptWords: [
@@ -140,7 +140,7 @@ export const INITIAL_SAMPLE_PROJECTS: Project[] = [
         captionEnabled: true,
         captionStyle: 'gradient',
         reframingX: 55,
-        videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4',
+        videoUrl: 'https://raw.githubusercontent.com/chthomos/video-media-samples/master/big-buck-bunny-1080p-30sec.mp4',
         thumbnailUrl: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=600&q=80',
         aspectRatio: '9:16',
         transcriptWords: [
@@ -176,7 +176,7 @@ export const INITIAL_SAMPLE_PROJECTS: Project[] = [
         captionEnabled: true,
         captionStyle: 'bold_yellow',
         reframingX: 50,
-        videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4',
+        videoUrl: 'https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/big_buck_bunny.mp4',
         thumbnailUrl: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=600&q=80',
         aspectRatio: '9:16',
         transcriptWords: [
@@ -205,7 +205,7 @@ export const INITIAL_SAMPLE_PROJECTS: Project[] = [
         captionEnabled: true,
         captionStyle: 'minimal',
         reframingX: 50,
-        videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4',
+        videoUrl: 'https://raw.githubusercontent.com/chthomos/video-media-samples/master/big-buck-bunny-480p-30sec.mp4',
         thumbnailUrl: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80',
         aspectRatio: '9:16',
         transcriptWords: [
